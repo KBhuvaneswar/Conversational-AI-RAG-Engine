@@ -40,9 +40,9 @@ The AI engine is designed to run as a Docker container.
 
     -   **Request Body (Form Fields):**
 
-        "user_id": (string) The ID of the user.
-        "product_id": (string) The ID of the product.
-        "file": (file) The PDF document.
+        "user_id": (string) The ID of the user.  
+        "product_id": (string) The ID of the product.  
+        "file": (file) The PDF document.  
 
     -   **Response Body:**
         ```json
