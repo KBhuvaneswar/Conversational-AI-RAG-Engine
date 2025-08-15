@@ -1,0 +1,15 @@
+# Python's cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# .git folder and any local IDE settings
+.git/
+.vscode/
+.idea/
+
+# Environment variables
+.env
